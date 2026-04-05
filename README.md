@@ -9,8 +9,6 @@
 - 🎓 &nbsp; Im currently getting my 2nd degree to work in Womens Health, as well as a sociology minor to help see how to advance the knowledge of Reproductive access for my community. 
 ## See my links for more info! Thanks! 🎀🎀🎀🎀🎀 
 
-(this is a Academic project being run for the month of April, 2026)
---
-
+- 🎓 &nbsp; (This is a Academic Project for the month of April, 2026.)
 
 
