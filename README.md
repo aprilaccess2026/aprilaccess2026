@@ -1,14 +1,13 @@
-## Hi there 👋
+## Hi 
 🎀🎀🎀🎀🎀
-## I'm Roe! Im an Adult and live in a Safe Haven State. 
-## If you are experiencing a Emergency, please call 911, 988, and 800,656,4673 for the RAINN hotline in situations of Rape and Sexual abuse. 
+## my name is olive  
+## I like horses, drawing, cosplay+anime, hiking, and goofin my fucking dick off
 🎀🎀🎀🎀🎀
-### 💻 &nbsp;About this Project
+### 💻 &nbsp; awesome life shit
 🎀🎀🎀🎀🎀
-- 🤝🏻 &nbsp; In 2024 I was assualted and had to get abortion access while living in a appealed Roe. V. Wade United States. It was terrifying, but I learned I was NEVER alone.
-- 🎓 &nbsp; Im currently getting my 2nd degree to work in Womens Health, as well as a sociology minor to help see how to advance the knowledge of Reproductive access for my community. 
+- 🤝🏻 &nbsp; I have some type of learning disability LMFAO but i struggle to spell, and sometimes i misread sentences. Its ok to call me out on misreading shit cuz ik my ass should slow down BUT yeah dyslexia be damned im not spelling restraunt correct.
+- 🎓 &nbsp; Im currently getting a degree in Dietitics/Nutrition. I hope to maybe work in Womens Hormonal health, or Special Needs children as a traveling dietitian to low income areas. (Tubies for life!!!!)
 ## See my links for more info! Thanks! 🎀🎀🎀🎀🎀 
 
--  &nbsp; (This is a Academic Project for the month of April, 2026.)
 
 
